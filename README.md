@@ -5,7 +5,7 @@
 <br/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=BCA+Student+%E2%80%A2+Aspiring+AI+Engineer;Software+Developer+%E2%80%A2+Lifelong+Learner;Building+with+Python%2C+C%2B%2B+%26+React;Open+to+Internships+%26+Collaborations" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=BCA+Student+%E2%80%A2+Aspiring+AI+Full+Stcak+Developer;Software+Developer+%E2%80%A2+Lifelong+Learner;Building+with+Python%2C+C%2B%2B+%26+React;Open+to+Internships+%26+Collaborations" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -26,21 +26,21 @@
 ```yaml
 about_me:
   name:        "Anshika Yadav"
-  role:        "BCA Student | Aspiring AI Engineer | Software Developer"
+  role:        "BCA Student | Aspiring AI Full Stack Developer | Software Developer"
   location:    "India 🇮🇳"
 
   currently:
     - "🎓 Pursuing BCA (Bachelor of Computer Applications)"
     - "🤖 Passionate about Artificial Intelligence & Software Development"
     - "🧠 Learning Data Structures and Algorithms (DSA)"
-    - "⚛️  Learning React and modern web development"
+    - "⚛️ Learning React and modern web development"
 
   interests:
     - "AI & Machine Learning"
     - "Full-Stack Development"
     - "Building real-world projects"
 
-  goal:        "To grow into a strong AI Engineer while mastering problem-solving and development skills"
+  goal:        "To grow into a strong AI while mastering problem-solving and development skills"
 
   open_to:     ["Internships", "Collaborations", "Learning Opportunities"]
 ```
@@ -98,7 +98,7 @@ about_me:
 - 🛠️ Build impactful, real-world projects
 - 🧠 Master problem-solving
 - 💼 Secure an internship opportunity
-- 🚀 Become a skilled AI Engineer
+- 🚀 Become a skilled AI Full Stack Developer
 
 </td>
 </tr>
@@ -163,7 +163,7 @@ about_me:
 
 <br/>
 
-*"Code is the closest thing we have to magic — and every great AI Engineer starts as a curious learner."*
+*"Code is the closest thing we have to magic — and every great AI Full Stack Developer starts as a curious learner."*
 
 </div>
 
